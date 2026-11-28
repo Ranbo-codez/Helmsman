@@ -1,0 +1,13 @@
+build/
+*.dmg
+.DS_Store
+*.iconset/
+samples/
+tools/probe
+tools/sheet
+windows/build/
+windows/dist/
+windows/*.spec
+__pycache__/
+*.pyc
+.venv/

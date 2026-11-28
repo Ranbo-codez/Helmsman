@@ -1,0 +1,32 @@
+HELMSMAN FOR WINDOWS — EXPERIMENTAL BETA — NOT TESTED ON WINDOWS
+================================================================
+
+Please read this before running it.
+
+* This Windows version has NEVER been tested on Windows with Roblox. It was ported
+  from the macOS app (which is tested) and built automatically. The only checks it
+  passed are an automatic self-test on a Windows build machine: its vision on a
+  made-up picture, its steering logic, its sea-event matching and Windows' text
+  recognition reading a made-up "<Prehistoric Island>" banner. It has never seen
+  or steered a real Blox Fruits boat.
+
+* It may not work at all. It may steer badly, crash, miss Prehistoric Island, or
+  press arrow keys when you don't expect it. There is NO guarantee of how well it
+  will work on Windows.
+
+* Watch it closely the first times. Touch the mouse to take over. Press Stop, or
+  Ctrl+Alt+H from anywhere, to stop it.
+
+What it does: looks at the Roblox window and presses the arrow keys (up, left,
+right, down) — the same key presses your keyboard sends — and only while Roblox is
+the front window. It never opens, reads or changes Roblox's files or memory.
+It's a lazy way to sail without holding the keys down yourself.
+
+How to run: unzip, double-click Helmsman.exe. Windows SmartScreen may warn that it
+is from an unknown publisher (it isn't code-signed): click "More info" then
+"Run anyway" — or build it yourself from the source on GitHub.
+
+Problems? Open an issue: https://github.com/Ranbo-codez/Helmsman/issues
+(include your run log from %APPDATA%\Helmsman\runs).
+
+Licence: PolyForm Noncommercial 1.0.0 — see LICENSE.txt. Created by Ranbir Dhall.
