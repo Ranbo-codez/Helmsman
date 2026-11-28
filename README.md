@@ -11,8 +11,7 @@ and stops and sounds an alarm when Prehistoric Island (or any sea event you pick
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ranbo-codez/Helmsman/releases/latest/download/Helmsman-Windows-EXPERIMENTAL-untested.zip">Windows: experimental beta</a> —
-  <b>⚠️ never tested on Windows, no guarantees</b> (<a href="#windows-experimental-beta--untested">read this first</a>)
+  Windows: an experimental, <b>untested</b> beta is in the works — not released yet (<a href="#windows-experimental-beta--untested">details</a>)
 </p>
 
 <p align="center">
@@ -99,16 +98,17 @@ With the menu bar icon on, closing the window keeps it sailing.
 
 > [!WARNING]
 > **The Windows version has never been tested on Windows.** It's a port of the macOS app's vision and steering to
-> Python, built automatically. Before each build it passes a self-test on a Windows machine: its vision on a made-up
-> picture, its steering logic, its sea-event matching, and Windows' text recognition reading a made-up
-> "&lt;Prehistoric Island&gt;" banner. **It has never seen or steered a real Blox Fruits boat on Windows.**
+> Python. Its vision gives the same answers as the macOS app on real Blox Fruits screenshots, and its self-test
+> (vision on a made-up picture, steering logic, sea-event matching) passes — but it has never been run on a Windows PC.
+> **It has never seen or steered a real Blox Fruits boat on Windows.**
 >
 > It may not work at all, may steer badly, crash, miss Prehistoric Island, or press arrow keys when you don't expect it.
 > **There is no guarantee of how well it will work on Windows.** Watch it closely, and press Stop or Ctrl+Alt+H if
 > anything looks wrong. Bug reports are very welcome.
 
-[Download Helmsman-Windows-EXPERIMENTAL-untested.zip](https://github.com/Ranbo-codez/Helmsman/releases/latest/download/Helmsman-Windows-EXPERIMENTAL-untested.zip),
-unzip it, read `READ-ME-FIRST.txt`, and run `Helmsman.exe`. It isn't code-signed, so SmartScreen may warn about an
+**Not released yet.** The source is in [`windows/`](windows) and will come out as a separate, clearly labelled
+experimental pre-release. Until then you can run it from source (see [Build it yourself](#build-it-yourself)).
+When released, it's a zip: unzip it, read `READ-ME-FIRST.txt`, and run `Helmsman.exe`. It isn't code-signed, so SmartScreen may warn about an
 unknown publisher: **More info → Run anyway**. Same rules as the Mac app: it only looks at the Roblox window and presses
 arrow keys while Roblox is in front. Its settings, history and run logs live in `%APPDATA%\Helmsman`. It doesn't save
 pictures of what it sees and has no menu bar/tray icon yet.
